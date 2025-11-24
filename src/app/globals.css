@@ -1,0 +1,14 @@
+/* Contact Section Background */
+#contact{
+  background: url(/images/map.jpg);
+}
+
+/* Footer Link Styling */
+#footer ul li a{
+  color: #262626;
+  font-weight: 500;
+  text-decoration: none;
+}
+#footer ul li a:hover{
+  text-decoration: underline;
+}
